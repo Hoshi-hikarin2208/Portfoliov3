@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Résumé studio · Renze Rivero</title><link rel="stylesheet" href="resume.css?v=12"></head><body>
+<header><a href="index.html"><span>✳</span> Renze Rivero</a><a class="back" href="index.html">← Portfolio</a><button id="print">Print</button><button class="primary" id="download">Download PDF ↓</button></header>
+<main><aside><div class="kicker">Portfolio tools</div><h1>Résumé studio</h1>
+<p>Choose a design and adjust the photo. Your edits stay in this tab.</p>
+<h2>Template</h2><div id="templates" role="group" aria-label="Résumé template">
+<button data-template="studio" aria-pressed="true"><span><i></i></span>Studio</button>
+<button data-template="classic" aria-pressed="false"><span><i></i></span>Classic</button>
+<button data-template="rose" aria-pressed="false"><span><i></i></span>Rose</button>
+</div>
+<h2>Photo · 2 × 2 inches</h2>
+<div class="upload"><div id="thumb"></div><div><button id="pick">Replace photo</button><button id="remove">Remove</button><input id="image" type="file" hidden accept="image/jpeg,image/png,image/webp"></div></div>
+<small id="photoStatus" role="status">Print at 100% scale for a 2 × 2-inch photo.</small>
+<details id="framing"><summary>Adjust framing</summary>
+<label>Zoom<input type="range" id="zoom" min="100" max="275" value="100"></label>
+<label>Horizontal position<input type="range" id="px" min="0" max="100" value="50"></label>
+<label>Vertical position<input type="range" id="py" min="0" max="100" value="5"></label>
+<button id="original">Restore GitHub photo</button></details>
+<h2>Résumé focus</h2><div id="presets" role="group" aria-label="Résumé focus"><button data-focus="web" aria-pressed="true">Web</button><button data-focus="game" aria-pressed="false">Games</button><button data-focus="server" aria-pressed="false">Servers</button></div>
+<small>Changing focus updates the role, summary and featured projects.</small>
+<details open><summary>Personal details</summary><div id="personal"></div>
+</details>
+<details><summary>Summary &amp; skills</summary><div id="profile"></div></details>
+<details open><summary>Selected projects</summary><p>Choose from your public repositories. Edit the descriptions or remove projects to shorten your résumé.</p>
+<div id="list"></div><label>Add a repository<select id="add"></select></label></details>
+<details><summary>Experience &amp; education</summary><div id="experience"></div></details>
+<a id="originalLink" class="ready" href="Renze-Rivero-Resume.pdf?v=12" download>Download original résumé (PDF) ↓</a><div class="bottom"><button id="restore">Reset résumé</button><a href="#preview">See preview ↓</a></div>
+</aside>
+<section id="preview"><div class="previewbar"><span id="designName">Live preview</span><span id="total" aria-live="polite"></span></div>
+<div id="sheets"></div>
+<p id="notice" role="status"></p>
+</section></main>
+<script src="repos.js?v=11"></script><script src="pdf-lib.js"></script><script src="resume-data.js"></script><script src="layout.js?v=12"></script><script src="headshot.js?v=12"></script><script src="resume.js?v=12"></script></body></html>
